@@ -1,6 +1,6 @@
 # Absence Management System — KPMG HackNow 2026
 
-> **Interactive project website:** [Open the Absence Management System showcase](https://github.com/saigautam3/Absence-Management-System/blob/main/index.html)
+> **Interactive project website:** [Open the Absence Management System showcase](https://saigautam3.github.io/Absence-Management-System/)
 
 A ServiceNow-based Absence Management System developed for **KPMG HackNow 2026** by **Team NowHackers**. It organizes employee absence requests, leave-balance validation, manager approvals and role-specific access in one workflow-driven application.
 
